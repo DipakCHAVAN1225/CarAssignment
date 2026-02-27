@@ -1,0 +1,191 @@
+/* ============================================
+   style.css — All styles for ITZFIZZ hero page
+   ============================================ */
+
+/* ── Reset ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Base ── */
+body {
+  background: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+
+/* Tall wrapper gives scroll room for sticky animation */
+.hero-wrapper {
+  height: 600vh;
+  position: relative;
+}
+
+/* Sticky panel that stays on screen while user scrolls */
+.hero-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Headline (sits behind the car, z-index: 1) ── */
+.headline-wrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+  width: 100%;
+  padding: 0 2rem;
+}
+
+.welcome-line {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 7rem);
+  letter-spacing: 0.35em;
+  color: #111;
+  line-height: 1;
+  opacity: 0;              /* hidden on load, JS reveals on scroll */
+  transform: translateY(0);
+}
+
+.itzfizz-line {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(4rem, 12vw, 14rem);
+  letter-spacing: 0.15em;
+  color: #111;
+  line-height: 0.85;
+  opacity: 0;              /* hidden on load, JS reveals on scroll */
+}
+
+/* ── Car layer (sits on top of headline, z-index: 10) ── */
+.car-layer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  will-change: transform;
+}
+
+/* ============================================
+   STATS ROW
+   ============================================ */
+.stats-row {
+  position: absolute;
+  bottom: 8%;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  z-index: 2;
+  opacity: 0;              /* shown by JS when scroll reaches 50% */
+}
+
+.stat {
+  text-align: center;
+  opacity: 0;              /* each stat fades in individually via JS */
+  transform: translateY(20px);
+}
+
+.stat-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3.5rem;
+  color: #111;
+  line-height: 1;
+  letter-spacing: 0.05em;
+}
+
+.stat-desc {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #888;
+  margin-top: 0.3rem;
+  max-width: 130px;
+}
+
+/* Small divider line above each stat number */
+.stat-line {
+  width: 24px;
+  height: 2px;
+  background: #111;
+  margin: 0 auto 0.6rem;
+}
+
+/* ============================================
+   SCROLL HINT
+   ============================================ */
+.scroll-hint {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #aaa;
+  z-index: 20;
+  opacity: 0;
+  animation: fadeHint 0.6s 1.8s ease forwards;
+}
+
+@keyframes fadeHint {
+  to { opacity: 1; }
+}
+
+/* ============================================
+   AFTER HERO SECTION
+   ============================================ */
+.after-section {
+  padding: 8rem 6rem;
+  border-top: 1px solid #eee;
+}
+
+.after-section h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 5rem;
+  letter-spacing: 0.08em;
+  color: #111;
+  margin-bottom: 1.5rem;
+}
+
+.after-section p {
+  color: #888;
+  font-size: 1rem;
+  line-height: 1.9;
+  max-width: 500px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+  padding: 2rem 6rem;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #bbb;
+}
+
+.footer-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.3em;
+  color: #111;
+}

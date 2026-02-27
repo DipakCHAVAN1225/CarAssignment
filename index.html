@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITZFIZZ</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP (animation library) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════ -->
+  <section class="hero-wrapper" id="hero">
+    <div class="hero-sticky">
+
+      <!-- Headline sits behind the car (z-index: 1) -->
+      <div class="headline-wrap" id="headline-wrap">
+        <div class="welcome-line" id="welcome-line">WELCOME TO</div>
+        <div class="itzfizz-line" id="itzfizz-line">ITZFIZZ</div>
+      </div>
+
+      <!-- Car sits on top of headline (z-index: 10) -->
+      <!-- SVG is loaded here by scroll.js via fetch -->
+      <div class="car-layer" id="car-layer"></div>
+
+      <!-- Stats revealed one by one on scroll -->
+      <div class="stats-row" id="stats-row">
+
+        <div class="stat" id="s1">
+          <div class="stat-line"></div>
+          <div class="stat-num">58%</div>
+          <div class="stat-desc">Increase in pick up point use</div>
+        </div>
+
+        <div class="stat" id="s2">
+          <div class="stat-line"></div>
+          <div class="stat-num">23%</div>
+          <div class="stat-desc">Decrease in customer phone calls</div>
+        </div>
+
+        <div class="stat" id="s3">
+          <div class="stat-line"></div>
+          <div class="stat-num">27%</div>
+          <div class="stat-desc">Increase in pick up point use</div>
+        </div>
+
+        <div class="stat" id="s4">
+          <div class="stat-line"></div>
+          <div class="stat-num">40%</div>
+          <div class="stat-desc">Decrease in customer phone calls</div>
+        </div>
+
+      </div>
+
+      <!-- Scroll hint shown after page loads -->
+      <p class="scroll-hint">↓ Scroll</p>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       AFTER HERO SECTION
+  ══════════════════════════════════ -->
+  <section class="after-section">
+    <h2>Beyond The Drive</h2>
+    <p>
+      Redefining last-mile logistics with precision technology and
+      data-driven insights. Our platform connects drivers and customers
+      in one seamless ecosystem.
+    </p>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer>
+    <span class="footer-logo">ITZFIZZ</span>
+    <span>© 2025 All rights reserved</span>
+  </footer>
+
+  <!-- Scroll animation logic -->
+  <script src="scroll.js"></script>
+
+</body>
+</html>
